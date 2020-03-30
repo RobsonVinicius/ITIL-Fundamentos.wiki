@@ -23,3 +23,6 @@ Experiência:
 * Melhoria de serviços
 * Programa de certificação
 
+
+[Cenário de gestão empresárial](https://github.com/RobsonVinicius/ITIL-Fundamentos/wiki/Cen%C3%A1rio-de-gest%C3%A3o-empresarial)
+
