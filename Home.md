@@ -1,7 +1,8 @@
 # ITIL Fundamentos
 
-**Instrutor Felipe Oliveira**
+**Instrutor: Felipe Oliveira**
 
+Linkedin: https://br.linkedin.com/in/felipeecoliveira
 Qualificações: 
 * Graduado em redes de computadores - FATECSJC
 * MBA em gerenciamento de projetos - FGV
