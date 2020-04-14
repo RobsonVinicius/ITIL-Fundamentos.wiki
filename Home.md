@@ -24,7 +24,6 @@ Experiência:
 * Transição de serviços
 * Operação de serviços
 * Melhoria de serviços
-* Programa de certificação
 
 
 
